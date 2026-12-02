@@ -1,0 +1,33 @@
+{
+  "name": "opencode-skills-marketplace",
+  "version": "0.1.0",
+  "description": "Marketplace support for OpenCode skills: add Claude/Copilot-style marketplaces from Git, enable the packages you want, keep them up to date, and manage everything from a terminal menu.",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./tui": "./src/tui.ts"
+  },
+  "bin": {
+    "opencode-skills-marketplace": "./src/cli.ts"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@opencode/plugin": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0"
+  },
+  "engines": {
+    "node": ">=22.6"
+  }
+}
