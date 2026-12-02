@@ -40,6 +40,16 @@ opencode-skills-marketplace update
 
 Auto-updating means whatever lands in a marketplace repo runs in your agent. Pin with `#<commit>` or turn off auto-update to control that.
 
+## Future: native OpenCode support
+
+OpenCode has no built-in marketplace concept yet. This plugin exists to fill that gap and
+should be retired once OpenCode supports it natively.
+
+Track: [anomalyco/opencode#28696](https://github.com/anomalyco/opencode/issues/28696) (marketplace support, open).
+
+When that issue ships, check whether native support covers Git-hosted `marketplace.json` catalogs,
+per-package selection and automatic updates. If it does, deprecate this plugin and point users to the built-in feature.
+
 ## Development
 
 ```sh
