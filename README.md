@@ -45,9 +45,13 @@ Auto-updating means whatever lands in a marketplace repo runs in your agent. Pin
 OpenCode has no built-in marketplace concept yet. This plugin exists to fill that gap and
 should be retired once OpenCode supports it natively.
 
-Track: [anomalyco/opencode#28696](https://github.com/anomalyco/opencode/issues/28696) (marketplace support, open).
+Track: [anomalyco/opencode#28696](https://github.com/anomalyco/opencode/issues/28696) (marketplace request).
+It was closed as "not planned" on 2026-11-12 to keep the tracker focused, but a maintainer
+[replied on 2026-11-16](https://github.com/anomalyco/opencode/issues/28696#issuecomment-6931979175)
+that a plugin marketplace is on the roadmap and should land within a month or two.
+Watch the issue and OpenCode release notes for it.
 
-When that issue ships, check whether native support covers Git-hosted `marketplace.json` catalogs,
+When a native marketplace ships, check whether native support covers Git-hosted `marketplace.json` catalogs,
 per-package selection and automatic updates. If it does, deprecate this plugin and point users to the built-in feature.
 
 ## Development
